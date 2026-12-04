@@ -1,178 +1,3 @@
-# Mon 2026-11-30
-
-## Gilroy
-
-18:30 - 19:30 [Pajama Storytime [Hora de Cuentos en Pijama]](https://sccl.bibliocommons.com/events/6a7fafcfaafa6100295cbd59)
-
-Please join us at Gilroy Library for the Pajama Storytime where we read stories, sing songs, play games, and wear our pajamas for children of all ages with Librarian Cameron! Learning while having fun.Every Monday at 6:30pm, in the Burrow
---
-Acompañenos en nuestra Hora de Cuentos en Pijama en la biblioteca de Gilroy, donde leemos cuentos, cantamos canciones, y jugamos con la bibliotecario Cameron. No olviden traer sus pijamas puestas. ¡Aprendan mientras se divierten!Cada Lunes a las 6:30pm en la zona infantil.
-
-## San Jose
-
-17:30 - 18:30 [Family Storytime and Stay & Play](https://sjpl.bibliocommons.com/events/6a2311ff3233d28b1b2d1249)
-
-Storytime is designed to accommodate a mix of ages and invites the entire family to participate in early literacy activities such as stories, songs, rhymes, fingerplays, and movement activities. Storytime is a fun and interactive experience for the whole family that promotes the joys of reading and learning for all ages. This program is geared for children of all ages and their parents/caregivers! 
-After Storytime concludes, we invite you to Stay &amp; Play! Until 6:30 pm the Storytime librarian and special toys will be on the Children&#39;s Room floor to keep the fun going. Meet new friends, play with toys, chat, get book recommendations, and maybe even create something!
-Storytime 5:30-6:00 PMStay &amp; Play 6:00-6:30 PM
-Free, with limited capacity.
-This program is developed to align with the Early Education Quality Standards.
-
-# Tue 2026-12-01
-
-## Atherton
-
-17:30 - 19:30 [Maker Exploration](https://smcl.bibliocommons.com/events/6aa30c92a5dbde002aa3a02c)
-
-Want to explore our Makerspace? Come and join us during our open hours to learn about 3D printers, Laser Cutters, and more!
-
-## Brisbane
-
-18:30 - 19:00 [Pajama Storytime](https://smcl.bibliocommons.com/events/6ab46bad08693b0f73743218)
-
-Get cozy with us at the library before bed! Families are invited to wind down with a 20-minute pajama storytime filled with stories, wiggles, and goodnight songs. Bring your little ones to enjoy a book or two, get those last sillies out, and end the day with a little library magic. Children are welcome to come dressed in their pajamas!
-
-## Campbell
-
-18:30 - 19:00 [Goodnight, Little Storytime](https://sccl.bibliocommons.com/events/6a877a3857c264087ad29021)
-
-Please join us for our evening storytime! There will be songs, silliness, and (of course) stories. 
-Pajamas are welcome. 
-Free, with limited capacity.
-Vehicle parking may be limited. A small number of strollers may be parked outside the Children&#39;s Room; no strollers in storytime, please.
-For accessibility accommodations (ex. ASL), please fill out the online form at sccld.org/accessibility 7+days prior to the event. If you need assistance with the form, speak with a staff member at your local library, call (408) 540-3945, or email us at ask@sccl.org.
-
-## Cupertino
-
-19:00 - 20:00 [Bel Canto Flutes Holiday Concert at Cupertino Library](https://sccl.bibliocommons.com/events/6afdec7b04009d0033896ad7)
-
-Tuesday, December 1, 7pmRoom 201 Bel Canto Flutes is an all flute ensemble featuring flutes of all shapes and sizes. Bel Canto Flutes enjoys showing off the beauty and flexibility of the flute performing repertoire that spans the ages and genres. Our program for you will feature melodies both familiar and new with antidotes about the music, composers and origins. Come join us as we share our joy of music making with you. For accessibility accommodations (ex. ASL), please fill out the online form at sccld.org/accessibility 7+days prior to the event. If you need assistance with the form, speak with a staff member at your local library, call (408) 540-3945, or email us at ask@sccl.org.
-
-## San Jose
-
-17:00 - 18:00 [Reading to Children](https://sjpl.bibliocommons.com/events/6a0df29643b41b3d0067dd3e)
-
-Our library volunteer Ms. Jenny will be available in the children&#39;s picture book area to read picture books to children. Children will have fun listening to stories while they develop a love for books and reading. Pre-registration is not required, and children may drop in to hear a story any time during the program.This program is best suited for preschoolers and children in grades K-3.
-
-# Wed 2026-12-02
-
-## Cupertino
-
-19:00 - 19:30 [Bedtime Story Time](https://sccl.bibliocommons.com/events/6a86278246e4c80031cbc102)
-
-Join us for evening Family Storytime in our program room! This storytime series is suitable for all ages and will feature stories, songs, rhymes and dances, all to encourage the development of crucial early literacy skills. Parents and children will listen together, learn together, and sing together.
-For accessibility accommodations (ex. ASL), please fill out the online form at sccld.org/accessibility 7+ days prior to the event. If you need assistance with the form, speak with a staff member at your local library, call (408) 540-3945, or email us at ask@sccl.org.
-
-## Pacifica
-
-19:00 - 19:45 [Family Storytime With Stay and Play](https://smcl.bibliocommons.com/events/694483eaddf5632800218c9b)
-
-Get ready to learn and play with your little one! Hear new stories, sing songs and learn wiggles that the whole family can enjoy together, from toddlers to grown-ups.After Storytime join us for Stay and Play, a time to engage in open-ended exploration and learning in the company of other children and caregivers.
-
-## Palo Alto
-
-18:30 - 19:15 [Music & Movement](https://paloalto.bibliocommons.com/events/6a3dbc0bfddb082f00fe14a6)
-
-Bring your dancing feet to the Mitchell Park Library on Wednesday evenings for Music &amp; Movement with Librarian Celina. Build early literacy skills through movement, songs, and dance.
-Instruments, songs, and dance moves will all be introduced so that everyone will be able to enjoy moving along to the music.
-This program is meant for families with children and no previous experience is needed!
-
-## San Jose
-
-17:00 - 18:00 [Volunteer Away Your Fines as a Branch Buddy](https://sjpl.bibliocommons.com/events/6946e842c967cb41207dc53f)
-
-Volunteer Away Your Fines at $20 per hour and earn community service hours while helping the library maintain a clean and welcoming environment. 
-Volunteers may be asked to assist with:
-Cleaning materials, bookshelves, furniture, and computersChildren&#39;s toys cleanup
-Details and Requirements:
-Must be able to commit to the 60-minute sessionAnyone under the age of 15 must volunteer alongside a parent/guardianNo experience or special skills necessaryThe library will provide supplies
-Space is limited. Drop ins permitted but priority is given to those who register in advance. To register, please call 408-808-3073, email ekmail@sjlibrary.org, or stop by the Educational Park Branch and speak to a staff member.
-ADA Accommodation Requests
-
----
-
-17:00 - 18:00 [Reading to Children](https://sjpl.bibliocommons.com/events/6ae141bee06996003a86628d)
-
-Participating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading and learning. 
-Children will enjoy one-on-one or small group interaction with our volunteer. They are also welcome to practice reading to our volunteer. Pre-registration is not required, and children may drop in to hear a story any time during the program. 
-This program is best suited for preschoolers and children in grades K to3 and will be held in the Children&#39;s area.
-Free. No registration required.
-
----
-
-17:30 - 18:30 [Family Storytime and Stay & Play](https://sjpl.bibliocommons.com/events/6a2311ff3233d28b1b2d124a)
-
-Storytime is designed to accommodate a mix of ages and invites the entire family to participate in early literacy activities such as stories, songs, rhymes, fingerplays, and movement activities. Storytime is a fun and interactive experience for the whole family that promotes the joys of reading and learning for all ages. This program is geared for children of all ages and their parents/caregivers! 
-After Storytime concludes, we invite you to Stay &amp; Play! Until 6:30 pm the Storytime librarian and special toys will be on the Children&#39;s Room floor to keep the fun going. Meet new friends, play with toys, chat, get book recommendations, and maybe even create something!
-Storytime 5:30-6:00 PMStay &amp; Play 6:00-6:30 PM
-Free, with limited capacity.
-This program is developed to align with the Early Education Quality Standards.
-
----
-
-17:30 - 18:15 [Indoor Music and Movement](https://sjpl.bibliocommons.com/events/69fbb1fd43b41b3d0064a3f4)
-
-Join us every Wednesday for Music and Movement at the King Library Children&#39;s Room.
-Music and Movement is designed to accommodate a mix of ages; we invite the entire family to participate in early literacy activities and develop motor skills through song and movement activities - sometimes with scarves, shakey eggs, and rhythm sticks! Music and Movement is a high energy Storytime - a fun and interactive experience for the whole family that promotes the joys of learning and movement. We&#39;ll start with a story, then move and groove to our monthly playlist.This program is best for children ages 2-8 with their caregivers, but all children with caregivers are welcome.
-Free, with limited capacity. Program finishes by 6:10pm.
-This program is developed to align with the Early Education Quality Standards.
-
----
-
-18:00 - 18:30 [Reading to Children](https://sjpl.bibliocommons.com/events/6a0632da43b41b3d00668cec)
-
-Participating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading and learning. 
-Children will enjoy a small group interaction with our volunteer and it will be held under the Read to Children sign, within the Children&#39;s Area.
-Free. No registration required.
- ADA Accommodation Requests
-
-# Thu 2026-12-03
-
-## Atherton
-
-17:30 - 19:30 [Maker Exploration](https://smcl.bibliocommons.com/events/6aa30c92a5dbde002aa3a02d)
-
-Want to explore our Makerspace? Come and join us during our open hours to learn about 3D printers, Laser Cutters, and more!
-
-## Milpitas
-
-17:00 - 20:00 [Friends of the Milpitas Library Big Winter Book Sale](https://sccl.bibliocommons.com/events/6aece6bc30b4d5b2f42beee1)
-
-Our quarterly 4-Day Sales feature a large number of books and media from all genres. The sales begin with a preview evening exclusively for Friends members and end with a Bargain Day.
-Prices at 4-Day Sales are as follows:
-Books: $1.50 per inchCDs: (music and software) 4 for $1.00Audio books, DVDs, VCDs and BluRay discs: $1 eachSoftware and games: $1 each or as markedBox sets of DVDs, CDs, or VCDs: individually priced based on the number of discs in the setSpecialty items: Individually pricedBargain Day Sales: $5 per paper grocery bag full of books and media.
-We accept the following forms of payment:
-Cash &amp; ChecksAll major Credit CardsApple Pay &amp; Google PayContactless payment available
-
-Thursday, December 3 is members-only night. Doors open from 5:00pm until 8:00pm. For Thursday night access to the sale, enter at the rear (east side) of the library. You must have a valid membership card for entry, or purchase a membership at the door. Individual memberships allow 1 person to enter; family memberships allow the entire family to enjoy the book sale. You must be present to hold a place in line – you cannot &#34;save&#34; your spot with boxes or other items. Learn more about memberships.
-
-Friday, December 4 is open to the public. Doors open from 10:00am until 5:00pm.Saturday, December 5 is open to the public. Doors open from 10:00am until 5:00pm.Sunday, December 6 is open to the public and is bargain day. Doors open from 10:00am until 4:00pm.
-Other Ongoing Friends of the Milpitas Library Sales
-The Book Nook
-We have a variety of great books available at great prices every day in the Book Nook behind the accounts desk on the first floor. All books are 50% off every Sunday.
-Amazon Sales
-We have a large catalog of books for sale on Amazon, and we try to offer the lowest price for every title that we list. The next time you&#39;re shopping for a used book on Amazon, look for our seller name: Friends of the Milpitas Community Library.
-Ebay Sales
-View our current listings on Ebay.
-For accessibility accommodations (ex. ASL), please fill out the online form at sccld.org/accessibility 7+days prior to the event. If you need assistance with the form, speak with a staff member at your local library, call (408) 540-3945, or email us at ask@lib.sccgov.org
-
-## San Jose
-
-17:00 - 18:00 [Reading to Children](https://sjpl.bibliocommons.com/events/6a4e8e007f5b862800a703b8)
-
-Our library volunteer Ms. Lincy will be available in the children&#39;s picture book area to read picture books to children. Children will have fun listening to stories while they develop a love for books and reading. Pre-registration is not required, and children may drop in to hear a story any time during the program. This program is best suited for preschoolers and children in grades K-3.
-ADA Accommodation Requests
-
----
-
-17:30 - 18:15 [Junior STEAM Club](https://sjpl.bibliocommons.com/events/6a985ab9b204780029978128)
-
-Join us every Thursday afternoon for a new STEAM adventure for young scientists and their caregivers, from robots to engineering to science to making. 
-October 29 - Robot Trick-or-Treat
-November 5 - Diwali Rangoli &amp; SymmetryNovember 12 - Leaf ExplorationNovember 19 - Thanksgiving Balloon ParadeNovember 26 - CANCELED for Thanksgiving
-Appropriate for ages 3 to 7. To prevent overcrowding, this program is held three times, with identical sessions at 3:30, 4:30, and 5:30 p.m..
-Free, with limited capacity. Tickets available at the desk 30 minutes before the program starts. All individuals (of any age) attending need a ticket and must be present to receive their ticket.
-
 # Fri 2026-12-04
 
 ## Cupertino
@@ -304,12 +129,6 @@ Join us in the Children&#39;s Activity Room for family fun with your little one!
 Browse &amp; buy beautiful children’s books, cookbooks, art books, collectibles &amp; thousands more titles. Proceeds benefit San Mateo County Libraries&#39; programming.
 Learn more at PacificaFriendsoftheLibrary.org.
 
----
-
-11:15 - 12:15 [Family Storytime With Stay and Play](https://smcl.bibliocommons.com/events/6971713d1a99273737905c74)
-
-Get ready to learn and play with your little one! Hear new stories, sing songs and learn wiggles that the whole family can enjoy together, from toddlers to grown-ups.After Storytime join us for Stay and Play, a time to engage in open-ended exploration and learning in the company of other children and caregivers.
-
 ## Palo Alto
 
 10:30 - 11:00 [Family Storytime](https://paloalto.bibliocommons.com/events/698e125a2a787a47a5e73bed)
@@ -340,6 +159,12 @@ Check us out! The Bookmobile extends full library services to residents in rura
 Hosted by the Friends of the Tully Community Branch Library.
 Choose from a large collection of books and media, both donations and gently used library items. We will also have a selection of holiday gifts and decorations for sale. Proceeds go toward funding library programs, books, and supplies. Come support your local library branch and find new treasures for yourself and your loved ones.
 ADA Accommodation Requests
+
+---
+
+10:00 - 11:00 [LEGO® Fun](https://sjpl.bibliocommons.com/events/6b0f12d26aa6bd003a31adec)
+
+Join us at Evergreen library on Saturdays for LEGO® fun. Bring your creativity and imagination to build unique models using our LEGO® and DUPLO® pieces.Children under 5 must be accompanied by their parents as small LEGO® pieces can be choking hazards.For children and families. No registration required.
 
 ---
 
@@ -387,15 +212,6 @@ ADA Accommodation Requests
 
 ---
 
-11:00 - 11:30 [Reading to Children](https://sjpl.bibliocommons.com/events/6a063389177319280019cdc3)
-
-Participating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading and learning. 
-Children will enjoy a small group interaction with our volunteer. Pre-registration is not required, and children may drop in to hear a story any time during the program. This program is best suited for preschoolers and children in grades K-3 and will be held in the Reading to Children corner, within the Children&#39;s Area.
-Free. No registration required.
- ADA Accommodation Requests
-
----
-
 11:00 - 11:30 [Family Storytime](https://sjpl.bibliocommons.com/events/69224c2d017605530000d4e8)
 
 Family Storytime is designed to accommodate a mix of ages and invites the entire family to participate in early literacy activities such as stories, songs, rhymes, fingerplays, and movement activities. Storytime is a fun and interactive experience for the whole family that promotes the joys of reading and learning.
@@ -410,10 +226,18 @@ ADA Accommodation Requests
 11:00 - 13:00 [Letters to the North Pole](https://sjpl.bibliocommons.com/events/6aff33ed0ad4ed003a0459ae)
 
 Celebrate the magic of the season! Get ready for a flurry of fun with this merry North Pole lineup: 
-✉️ Letters to the North Pole: Send your holiday wishes straight to Santa&#39;s mailbox!✂️Festive Crafts: Create a keepsake to brighten your holiday.🎁 Gifts from Santa’s Workshop: Book giveaways and more delightful surprises!🍪 Holiday Treats: Savor seasonal snacks to warm your heart.📸 Winter Wonderland Photo Op: Pose with our Winter Wonderland display and jolly, inflatable friends.
+Letters to the North Pole: Send your holiday wishes straight to Santa&#39;s mailbox.Festive Crafts: Create a keepsake to brighten your holiday.Gifts from Santa’s Workshop: Book giveaways and more delightful surprises.Holiday Treats: Savor seasonal snacks to warm your heart.Winter Wonderland Photo Op: Pose with our Winter Wonderland display and jolly, inflatable friends.
 More Details
-🎈 Suggested Age Range: Perfect for children aged 0-10 years.📚 Gift Books: Giveaways are available on a first-come, first-served basis while supplies last.📅 Winter Wonderland on Display: December 2, 2024 – January 2, 2025. This event may last only one magical afternoon, but you&#39;ll have a full month to capture the perfect photo.
-❤️Program lovingly sponsored by the Friends of the Berryessa Library.🎄✨
+Suggested Age Range: Perfect for children aged 0 to 10 years. Gift Books: Giveaways are available on a first-come, first-served basis while supplies last. Winter Wonderland on Display: December 2, 2024 – January 2, 2025. This event may last only one magical afternoon, but you&#39;ll have a full month to capture the perfect photo.
+Program lovingly sponsored by the Friends of the Berryessa Library.This event is part of our Winter Holidays and Christmas celebrations at the library.
+
+---
+
+11:00 - 11:30 [Reading to Children](https://sjpl.bibliocommons.com/events/6a063389177319280019cdc3)
+
+Participating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading and learning. 
+Children will enjoy a small group interaction with our volunteer. Pre-registration is not required, and children may drop in to hear a story any time during the program. This program is best suited for preschoolers and children in grades K-3 and will be held in the Reading to Children corner, within the Children&#39;s Area.
+Free. No registration required.
 
 ---
 
@@ -425,14 +249,6 @@ Cleaning materials, bookshelves, furniture, and computersChildren&#39;s toys cle
 Details and Requirements
 Must be able to commit to the 60-minute sessionAnyone under the age of 15 must volunteer alongside a parent/guardianNo experience or special skills necessaryThe library will provide supplies
 Space is limited. Drop ins permitted but priority is given to those who register in advance. To register, please call 408-808-3040 or email abmail@sjlibrary.org.
-
----
-
-13:00 - 14:00 [Reading to Children with Bria](https://sjpl.bibliocommons.com/events/69f53e43f29b90618e001eba)
-
-Participating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading and learning. Children will enjoy one-on-one or small group interaction with our volunteer. Kids are also welcome to practice reading to our volunteer.
-This is a once a month Reading to Children event. Stop by and hear the special voice talents of Ms. Bria.
-Reading to Children will take place in the 2nd Floor Picture Book Area.
 
 ---
 
@@ -456,12 +272,11 @@ ADA Accommodation Requests
 
 ---
 
-15:00 - 16:00 [Reading to Children](https://sjpl.bibliocommons.com/events/6ae13f7efee2d21deb263688)
+13:00 - 14:00 [Reading to Children with Bria](https://sjpl.bibliocommons.com/events/69f53e43f29b90618e001eba)
 
-Participating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading and learning. 
-Children will enjoy one-on-one or small group interaction with our volunteer. They are also welcome to practice reading to our volunteer. Pre-registration is not required, and children may drop in to hear a story any time during the program. 
-This program is best suited for preschoolers and children in grades K to 3 and will be held in the Children&#39;s area.
-Free. No registration required.
+Participating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading and learning. Children will enjoy one-on-one or small group interaction with our volunteer. Kids are also welcome to practice reading to our volunteer.
+This is a once a month Reading to Children event. Stop by and hear the special voice talents of Ms. Bria.
+Reading to Children will take place in the 2nd Floor Picture Book Area.
 
 ---
 
@@ -472,6 +287,15 @@ For registration information please visit: oneinmath.com
 This program is suitable for children K-3rd grade.
 Free. Registration required. 
 ADA Accommodation Requests
+
+---
+
+15:00 - 16:00 [Reading to Children](https://sjpl.bibliocommons.com/events/6ae13f7efee2d21deb263688)
+
+Participating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading and learning. 
+Children will enjoy one-on-one or small group interaction with our volunteer. They are also welcome to practice reading to our volunteer. Pre-registration is not required, and children may drop in to hear a story any time during the program. 
+This program is best suited for preschoolers and children in grades K to 3 and will be held in the Children&#39;s area.
+Free. No registration required.
 
 ## Saratoga
 
@@ -524,8 +348,8 @@ For accessibility accommodations (ex. ASL), please fill out the online form at s
 11:00 - 11:45 [Winter Magic Show with Magician Mike Della Penna](https://sccl.bibliocommons.com/events/6af3c998e4f7a1002c07127c)
 
 Come warm yourself this season with a little fun and a whole lot of wonder at a magic show inspired by the most magical season of the year, a time of shorter days, colder nights, and annual celebrations of light! Come laugh, smile, and participate in this very special seasonal magic show.
-Magician Mike Della Penna is a favorite at preschools, libraries and family venues. He is known for captivating the 3-to-8-year-old crowd with his laughter-filled, participatory magic shows.Due to limited space, we will start handing out free tickets 30 minutes before this event. Groups will be limited to one adult. 
-For accessibility accommodations (ex. ASL), please fill out the online form at sccld.org/accessibility 7+days prior to the event. If you need assistance with the form, speak with a staff member at your local library, call (408) 540-3945, or email us at ask@lib.sccgov.org.
+Magician Mike Della Penna is a favorite at preschools, libraries and family venues. He is known for captivating the 3-to-8-year-old crowd with his laughter-filled, participatory magic shows.
+Due to limited space, we will start handing out free tickets 30 minutes before this event. Groups will be limited to one adult. Many thanks to the Friends of the Los Altos Library for making this program possible.For accessibility accommodations (ex. ASL), please fill out the online form at sccld.org/accessibility 7+days prior to the event. If you need assistance with the form, speak with a staff member at your local library, call (408) 540-3945, or email us at ask@lib.sccgov.org.
 
 ---
 
@@ -536,7 +360,9 @@ It’s every bit as enchanting as the first film, perhaps even more so.
 (And is one of the few sequels to rate 100% on Rotten Tomatoes!)
 
  Doors open at 2:00 PM, and movie begins at 2:10 PM
-Adults need to stay in the room with their children.For accessibility accommodations (ex. ASL), please fill out the online form at sccld.org/accessibility 7+days prior to the event. If you need assistance with the form, speak with a staff member at your local library, call (408) 540-3945 or email us at ask@lib.sccgov.org.
+Adults need to stay in the room with their children.This event is generously sponsored by the Friends of the Los Altos Library.
+
+For accessibility accommodations (ex. ASL), please fill out the online form at sccld.org/accessibility 7+days prior to the event. If you need assistance with the form, speak with a staff member at your local library, call (408) 540-3945 or email us at ask@lib.sccgov.org.
 
 ## Milpitas
 
@@ -569,6 +395,12 @@ New to the children’s area at Milpitas Library? Have questions about how to fi
 
 Differentiate between library collections and identify which collections are best for their child.Leverage printed and digital reader’s advisory aids to find items for their children.Search for items in the catalog and use search facets to narrow results.If you have specific questions you would like answered during the program please email Luke at luke.kim@lib.sccgov.orgFor accessibility accommodations (ex. ASL), please fill out the online form at sccld.org/accessibility 7+days prior to the event. If you need assistance with the form, speak with a staff member at your local library, call (408) 540-3945, or email us at ask@lib.sccgov.org.
 
+## Pacifica
+
+15:00 - 19:00 [Bookmobile: Rockaway Tree Lighting Festival](https://smcl.bibliocommons.com/events/6b0de810c3c08a0033688945)
+
+The Bookmobile is attending the annual Rockaway Tree Lighting Ceremony in Pacifica. This free, family-friendly event offers arts and crafts activities, live music and performances, food trucks, local vendors, and a magical tree lighting. This event is organized by the Pacifica Chamber of Commerce &amp; Visitor Center, and the Bookmobile is excited to join in the fun! Visit the Chamber&#39;s website for updated information: Annual Events – Pacifica Chamber of Commerce
+
 ## San Carlos
 
 10:30 - 11:00 [Playtime Storytime](https://smcl.bibliocommons.com/events/6a595f307d9501df1a270947)
@@ -583,21 +415,20 @@ Come visit for an hour of fun with an easy craft or explore 3D printing with an 
 
 ## San Jose
 
-12:30 - 13:30 [Reading to Children](https://sjpl.bibliocommons.com/events/6ac13257377296003a496fa6)
-
-Participating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading and learning. 
-Children will enjoy one-on-one or small group interaction with our volunteer. They are also welcome to practice reading to our volunteer. Pre-registration is not required, and children may drop in to hear a story any time during the program. This program is best suited for preschoolers and children in grades K-3 and will be held in the Children&#39;s Picture Book area.
-This program runs concurrently with our Baby &amp; Toddler Storytime and offers young ones a quieter/low-energy alternative.
-Free. No registration required.
- ADA Accommodation Requests
-
----
-
 12:30 - 13:30 [Family Storytime](https://sjpl.bibliocommons.com/events/684dbac685662d08198690e9)
 
 Storytime is designed to accommodate a mix of ages and invites the entire family to participate in early literacy activities such as stories, songs, rhymes, fingerplays, and movement activities. Storytime is a fun and interactive experience for the whole family that promotes the joys of reading and learning for all ages. This program is geared for children of all ages and their parents/caregivers! After Storytime concludes, families are invited to Stay &amp; Play! For 30 minutes after storytime, special, age-appropriate toys will be available to keep the fun going.
 Storytime 12:30–1 p.m.Stay &amp; Play 1–1:30 p.m.
 This program is developed to align with the Early Education Quality Standards.
+Free. No registration required.
+
+---
+
+12:30 - 13:30 [Reading to Children](https://sjpl.bibliocommons.com/events/6ac13257377296003a496fa6)
+
+Participating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading and learning. 
+Children will enjoy one-on-one or small group interaction with our volunteer. They are also welcome to practice reading to our volunteer. Pre-registration is not required, and children may drop in to hear a story any time during the program. This program is best suited for preschoolers and children in grades K-3 and will be held in the Children&#39;s Picture Book area.
+This program runs concurrently with our Baby &amp; Toddler Storytime and offers young ones a quieter/low-energy alternative.
 Free. No registration required.
 
 ---
@@ -620,14 +451,6 @@ ADA Accommodation Requests
 
 Join us for an afternoon featuring a variety of fun arts and crafts activities for kids. All tools and supplies are provided.
 Free. No registration required.
-ADA Accommodation Requests
-
----
-
-13:00 - 14:00 [Reading to Children with Kathy](https://sjpl.bibliocommons.com/events/6ada5ac229c3d6003331c02f)
-
-Participating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading and learning. Children will enjoy one-on-one or small group interaction with our volunteer. Kids are also welcome to practice reading to our volunteer.
-Reading to Children will take place in the Children&#39;s Area. 
 ADA Accommodation Requests
 
 ---
@@ -657,21 +480,27 @@ ADA Accommodation Requests
 
 ---
 
-14:00 - 15:00 [Reading to Children ](https://sjpl.bibliocommons.com/events/6a722160f213992f00c97329)
-
-Participating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading, and learning. It can also help them reach academic success.
-Children will enjoy one-on-one or small group interaction with our adult volunteer. They are also welcome to practice reading to our volunteer. Pre-registration is not required, and children may drop in to hear a story any time during the program. This program is best suited for preschoolers and children in grades K-3 and will be held in the Children&#39;s Area.
-Free. No registration required.
- ADA Accommodation Requests
-
----
-
 14:00 - 15:00 [Reading to Children](https://sjpl.bibliocommons.com/events/6ae25612035faf0033dfbcbb)
 
 Participating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading and learning. 
 Children will enjoy one-on-one or small group interaction with our volunteer, Janani. They are also welcome to practice reading to our volunteer. Pre-registration is not required, and children may drop in to hear a story any time during the program. 
 This program is best suited for preschoolers and children in grades K-3 and will be held in the Children&#39;s area.
 Free. No registration required.
+
+---
+
+14:00 - 15:00 [Reading to Children ](https://sjpl.bibliocommons.com/events/6a722160f213992f00c97329)
+
+Participating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading, and learning. It can also help them reach academic success.
+Children will enjoy one-on-one or small group interaction with our adult volunteer. They are also welcome to practice reading to our volunteer. Pre-registration is not required, and children may drop in to hear a story any time during the program. This program is best suited for preschoolers and children in grades K-3 and will be held in the Children&#39;s Area.
+Free. No registration required.
+
+---
+
+14:00 - 15:00 [Reading to Children with Kathy](https://sjpl.bibliocommons.com/events/6ada5ac229c3d6003331c02f)
+
+Participating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading and learning. Children will enjoy one-on-one or small group interaction with our volunteer. Kids are also welcome to practice reading to our volunteer.
+Reading to Children will take place in the Children&#39;s Area.
 
 ---
 
@@ -703,15 +532,6 @@ ADA Accommodation Requests
 
 ---
 
-16:00 - 16:30 [Reading to Children](https://sjpl.bibliocommons.com/events/6a5abf13f4e5db3d00c28663)
-
-Participating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading and learning. 
-Children will enjoy a small group interaction with our volunteer and it will be held under the Read to Children sign, within the Children&#39;s Area.
-Free. No registration required.
- ADA Accommodation Requests
-
----
-
 16:00 - 17:00 [Indoor Family Storytime + Stay & Play ft. "Faux Paws" Pet Adoption](https://sjpl.bibliocommons.com/events/69fb8818703c33630025dedb)
 
 Best for children ages 0-8 with their caregivers; all families welcome!On 12/6, our Storytime will be Pets themed. Then, due to a generous community donation of brand new/mint condition small stuffed animals, during Stay &amp; Play we will have a &#34;Faux Paws&#34; pet adoption. Children can choose a friend to take home, and we will have adoption certificates to commemorate the moment as well as encourage personal responsibility needed for pet ownership. While supplies last; first come, first served.
@@ -724,6 +544,14 @@ Free, with limited capacity.
 
 This program is developed to align with the Early Education Quality Standards.
 ADA Accommodation Requests
+
+---
+
+16:00 - 16:30 [Reading to Children](https://sjpl.bibliocommons.com/events/6a5abf13f4e5db3d00c28663)
+
+Participating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading and learning. 
+Children will enjoy a small group interaction with our volunteer and it will be held under the Read to Children sign, within the Children&#39;s Area.
+Free. No registration required.
 
 # Mon 2026-12-07
 
@@ -786,4 +614,276 @@ Oct 13 - Paper Flowers
 Nov 10 - Woven Paper Placemats
 Dec 8 - Holiday Cards
 For accessibility accommodations (ex. ASL), please fill out the online form at sccld.org/accessibility 7+ days prior to the event. If you need assistance with the form, speak with a staff member at your local library, call (408) 540-3945, or email us at ask@lib.sccgov.org.
+
+## San Jose
+
+17:00 - 18:00 [Reading to Children](https://sjpl.bibliocommons.com/events/6a0df29643b41b3d0067dd3f)
+
+Our library volunteer Ms. Jenny will be available in the children&#39;s picture book area to read picture books to children. Children will have fun listening to stories while they develop a love for books and reading. Pre-registration is not required, and children may drop in to hear a story any time during the program.This program is best suited for preschoolers and children in grades K-3.
+
+# Wed 2026-12-09
+
+## Cupertino
+
+19:00 - 19:30 [Bedtime Story Time](https://sccl.bibliocommons.com/events/6a86278246e4c80031cbc103)
+
+Join us for evening Family Storytime in our program room! This storytime series is suitable for all ages and will feature stories, songs, rhymes and dances, all to encourage the development of crucial early literacy skills. Parents and children will listen together, learn together, and sing together.
+For accessibility accommodations (ex. ASL), please fill out the online form at sccld.org/accessibility 7+ days prior to the event. If you need assistance with the form, speak with a staff member at your local library, call (408) 540-3945, or email us at ask@sccl.org.
+
+## Morgan Hill
+
+18:30 - 20:30 [Gingerbread Town Decorating Party for Teens and Adults](https://sccl.bibliocommons.com/events/6b04c0cc6f70213354aa35f9)
+
+Get into the holiday spirit with our Gingerbread Town Decorating Party! Gather your friends for a delightful afternoon of icing, candies, and creative confections.Reserve one house to decorate together. The house will stay at the library and be on display in our gingerbread town until 12/29.
+The house and decorations are provided. One house per table
+If you would like to add a house to the town you can bring your own in to be displayed until 12/29.
+Registration only. Please register once per group/ table/ gingerbread house.
+For accessibility accommodations (ex. ASL), please fill out the online form at sccld.org/accessibility 7+ days prior to the event. If you need assistance with the form, speak with a staff member at your local library, call (408) 540-3945, or email us at ask@lib.sccgov.org
+
+## Pacifica
+
+19:00 - 19:45 [Family Storytime With Stay and Play](https://smcl.bibliocommons.com/events/694483eaddf5632800218c9c)
+
+Get ready to learn and play with your little one! Hear new stories, sing songs and learn wiggles that the whole family can enjoy together, from toddlers to grown-ups.After Storytime join us for Stay and Play, a time to engage in open-ended exploration and learning in the company of other children and caregivers.
+
+## Palo Alto
+
+18:30 - 19:15 [Music & Movement](https://paloalto.bibliocommons.com/events/6a3dbc0bfddb082f00fe14a7)
+
+Bring your dancing feet to the Mitchell Park Library on Wednesday evenings for Music &amp; Movement with Librarian Celina. Build early literacy skills through movement, songs, and dance.
+Instruments, songs, and dance moves will all be introduced so that everyone will be able to enjoy moving along to the music.
+This program is meant for families with children and no previous experience is needed!
+
+## San Carlos
+
+18:30 - 19:00 [Pajama Storytime](https://smcl.bibliocommons.com/events/6b035a6fe6adc81f2ab3bc9b)
+
+Get cozy with us at the library before bed! Families are invited to wind down with a pajama storytime filled with stories, wiggles, and goodnight songs. Bring your little ones to enjoy a book or two, get those last sillies out, and end the day with a little library magic. Children are welcome to come dressed in their pajamas! If it&#39;s a clear night, afterward we&#39;ll invite families to say goodnight to the stars with our library&#39;s telescope!
+
+## San Jose
+
+17:00 - 18:00 [Reading to Children](https://sjpl.bibliocommons.com/events/6ae141bee06996003a86628e)
+
+Participating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading and learning. 
+Children will enjoy one-on-one or small group interaction with our volunteer. They are also welcome to practice reading to our volunteer. Pre-registration is not required, and children may drop in to hear a story any time during the program. 
+This program is best suited for preschoolers and children in grades K to3 and will be held in the Children&#39;s area.
+Free. No registration required.
+
+---
+
+17:30 - 18:30 [Family Storytime and Stay & Play](https://sjpl.bibliocommons.com/events/6a2311ff3233d28b1b2d124c)
+
+Storytime is designed to accommodate a mix of ages and invites the entire family to participate in early literacy activities such as stories, songs, rhymes, fingerplays, and movement activities. Storytime is a fun and interactive experience for the whole family that promotes the joys of reading and learning for all ages. This program is geared for children of all ages and their parents/caregivers! 
+After Storytime concludes, we invite you to Stay &amp; Play! Until 6:30 pm the Storytime librarian and special toys will be on the Children&#39;s Room floor to keep the fun going. Meet new friends, play with toys, chat, get book recommendations, and maybe even create something!
+Storytime 5:30-6:00 PMStay &amp; Play 6:00-6:30 PM
+Free, with limited capacity.
+This program is developed to align with the Early Education Quality Standards.
+
+---
+
+17:30 - 18:15 [Indoor Music and Movement](https://sjpl.bibliocommons.com/events/69fbb1fd43b41b3d0064a3f5)
+
+Join us every Wednesday for Music and Movement at the King Library Children&#39;s Room.
+Music and Movement is designed to accommodate a mix of ages; we invite the entire family to participate in early literacy activities and develop motor skills through song and movement activities - sometimes with scarves, shakey eggs, and rhythm sticks! Music and Movement is a high energy Storytime - a fun and interactive experience for the whole family that promotes the joys of learning and movement. We&#39;ll start with a story, then move and groove to our monthly playlist.This program is best for children ages 2-8 with their caregivers, but all children with caregivers are welcome.
+Free, with limited capacity. Program finishes by 6:10pm.
+This program is developed to align with the Early Education Quality Standards.
+
+---
+
+18:00 - 18:30 [Reading to Children](https://sjpl.bibliocommons.com/events/6a0632da43b41b3d00668ced)
+
+Participating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading and learning. 
+Children will enjoy a small group interaction with our volunteer and it will be held under the Read to Children sign, within the Children&#39;s Area.
+Free. No registration required.
+ ADA Accommodation Requests
+
+# Thu 2026-12-10
+
+## Atherton
+
+17:30 - 19:30 [Maker Exploration](https://smcl.bibliocommons.com/events/6aa30c92a5dbde002aa3a02f)
+
+Want to explore our Makerspace? Come and join us during our open hours to learn about 3D printers, Laser Cutters, and more!
+
+## Foster City
+
+18:00 - 19:30 [Russian Speakers Family Gathering](https://smcl.bibliocommons.com/events/6a5139514523092f002f1993)
+
+Raising a Russian-speaking family? On the second Thursday of every month, join us at the library for a casual meetup for Russian-language speakers. You can connect with other families, participate in optional activities, and learn about local resources and our collection of Russian materials for both children and adults. We look forward to welcoming your family to the library for an evening of conversation, connection, and fun!
+Приходите в нашу библиотеку каждый второй четверг месяца на неформальную встречу русскоговорящих! Это отличная возможность познакомиться с другими семьями, поучавствовать в факультативных активностях, а также узнать больше о местных ресурсах и нашей коллекции материалов на русском языке — для детей и взрослых. Будем рады видеть вас и вашу семью!
+
+## San Jose
+
+17:00 - 18:00 [Reading to Children](https://sjpl.bibliocommons.com/events/6a4e8e007f5b862800a703b9)
+
+Our library volunteer Ms. Lincy will be available in the children&#39;s picture book area to read picture books to children. Children will have fun listening to stories while they develop a love for books and reading. Pre-registration is not required, and children may drop in to hear a story any time during the program. This program is best suited for preschoolers and children in grades K-3.
+
+---
+
+17:30 - 18:15 [Junior STEAM Club](https://sjpl.bibliocommons.com/events/6a985ab9b20478002997812b)
+
+Join us every Thursday afternoon for a new STEAM adventure for young scientists and their caregivers, from robots to engineering to science to making.
+
+
+
+December 3 - ShapesDecember 10 - Code &amp; Go Robot MiceDecember 17 - Gingerbread ArchitectureDecember 24 &amp; 31 - CANCELED for Winter Break
+Appropriate for ages 3 to 7. To prevent overcrowding, this program is held three times, with identical sessions at 3:30, 4:30, and 5:30 p.m..
+Free, with limited capacity. Tickets available at the desk 30 minutes before the program starts. All individuals (of any age) attending need a ticket and must be present to receive their ticket.
+
+# Sat 2026-12-12
+
+## Atherton
+
+10:30 - 11:30 [Family Storytime With Stay and Play!](https://smcl.bibliocommons.com/events/6a97433c341bb11431ee69ce)
+
+Get ready to learn and play with your little one! Hear new stories, sing songs and learn wiggles that the whole family can enjoy together, from toddlers to grown-ups.
+This event will be held in the children&#39;s room at the Atherton Library. Storytime will be held for the first 30 minutes of the hour. After Storytime, join us for Stay and Play, where kids and their caregivers can practice interpersonal skills and have fun learning to share and socialize!
+
+---
+
+10:30 - 11:00 [Bilingual Russian/English Storytime | Двуязычные Детские Чтения](https://smcl.bibliocommons.com/events/6afd58cc32ce6d08d54b9f2a)
+
+Join us for bilingual Russian and English stories and music the whole family will love! Children of all ages will enjoy listening, singing and playing along.Присоединяйтесь к нам, чтобы послушать рассказы и музыку на английском и русском языках, которые понравятся всей семье! Дети всех возрастов с удовольствием будут слушать истории, петь и играть вместе.
+
+---
+
+11:00 - 13:00 [Maker Exploration for Families](https://smcl.bibliocommons.com/events/6a67c5bccca66c2f00a66758)
+
+Want to explore our Makerspace? Come and join us during our open hours to learn about 3D Printing and Laser cutting!
+This session is intended for families of all ages looking to explore our space!
+Open Makerspace at Atherton Library is also available on:
+Tuesdays and Thursdays from 5:30-7:30 PM
+
+## Belmont
+
+10:30 - 11:30 [Family Storytime with Stay & Play](https://smcl.bibliocommons.com/events/6a3b0cd7c134422d50e9e864)
+
+Come along on an imaginary adventure. Hear new stories, sing songs and learn wiggles that the whole family can enjoy together, from toddlers to grown-ups.After Storytime join us for Stay and Play, a time to engage in open-ended exploration and learning in the company of other children and caregivers.
+
+---
+
+14:00 - 16:00 [Maker Hangout](https://smcl.bibliocommons.com/events/6a5546ebc7e02e3d0068e0fe)
+
+Discover what you can make using our library maker tools. Sometimes techy, sometimes crafty, always fun! For all ages!
+No registration required. First-come, first-served as space and equipment permit.
+
+---
+
+15:00 - 16:00 [Winter Music Festival: David Rocha Jazz](https://smcl.bibliocommons.com/events/6b11b6ffa2cc91003a520ba7)
+
+David Rocha Jazz plays an eclectic mix of modern jazz compositions, drawing from over three hundred tunes in our library. This includes bossa nova, swing, jazz rock, Latin, jazz waltz, ballads and blues. In addition to doing our arrangements on the melodies, we all take individual solos on the specific chord changes that each melody is based on. Daivd Rocha Jazz solos aren’t written out or memorized. They are all improvised spontaneously which makes jazz such a unique art form.No registration required!
+
+## Campbell
+
+10:00 - 13:00 [Friends of the Campbell Library Used Book Sale](https://sccl.bibliocommons.com/events/6a4ec0f3cca66c2f00a22487)
+
+Join us for the Friends of the Campbell Library used book sale! Items for sale include puzzles, games, hardback fiction books, children&#39;s books, romances, thrillers, audio books, DVDs, CDs, and a variety of &#39;how to&#39; books. 
+Pay cash, check, Zelle, card, or Venmo.Remember to bring a bag for your purchases!Sign up to hear about more upcoming Book Sales at the Friends of the Campbell Library&#39;s website:  
+Sales - Friends of the Campbell Library
+
+## Cupertino
+
+10:30 - 11:00 [Winter Storytime](https://sccl.bibliocommons.com/events/6afe8547e4f7a1002c08ec05)
+
+Join us for Family Winter Storytime with festive winter stories, songs, rhymes, and dances featuring a holly jolly guest, Santa! 
+Storytime is limited to the first 100 families, with a maximum of 2 adults per family group. Please bring a yoga mat or blanket to sit on.Generously sponsored by the Friends of Cupertino Library. For accessibility accommodations (ex. ASL), please fill out the online form at sccld.org/accessibility 7+days prior to the event. If you need assistance with the form, speak with a staff member at your local library, call (408) 540-3945, or email us at ask@sccl.org.
+
+---
+
+14:00 - 17:00 [Pop-Up Bug Museum ](https://sccl.bibliocommons.com/events/6b0dc93914ad16002cb74a95)
+
+Step into the fascinating world of insects with Beetlelady&#39;s Pop-Up Bug Museum! A hands-on adventure featuring live bug terrariums, stunning terrestrial arthropod displays from across the globe, interactive all-ages activities, and engaging video content. Discover the incredible wonders of the insect world up close!This event is made possible with the support of the Cupertino Library Foundation. For accessibility accommodations (ex. ASL), please fill out the online form at sccld.org/accessibility 7+days prior to the event. If you need assistance with the form, speak with a staff member at your local library, call (408) 540-3945, or email us at ask@sccl.org.
+
+## Gilroy
+
+10:00 - 13:00 [Big Book Sale (Gran venta de libros) of the Friends of the Gilroy Library](https://sccl.bibliocommons.com/events/694b56f47f0b8a3e004e22fa)
+
+The Friends of the Gilroy Library invite eveyone to our monthly big book sale!  This special sale is held on the second Saturday of every month. All ages are welcome to browse and find a great deal! We sell hardback and paperback books, blu rays, DVDs, audiobook and music CDs in many languages. Prices vary from 50 cents for paperbacks and up for other items. Purchase a bag full for $5 for members and $8 for nonmembers. Credit card purchase available for amounts over $5.00.
+Annual Membership rates:
+$5.00 Individual$10.00 Family$25.00 Patron/Business$100.00 Library Friends Champion
+Join or renew membership at http://friendsofgilroylibrary....
+Ongoing Bookstore hours:
+Monday 1pm-3pmTuesday 1pm-3pmWednesday 1pm-4pmThursday 10am-3pmFriday 1-3 pm4th Saturday of the month 10am-1pm
+Proceeds help fund extra programs and resources for the Gilroy Library.---------------------
+
+Los Amigos de la Biblioteca de Gilroy los invitan a nuestra gran venta mensual de libros. Esta venta especial se realiza el segundo sábado de cada mes. ¡Invitamos a personas de todas las edades a explorar y encontrar grandes ofertas! Vendemos libros de tapa dura y blanda, Blu-rays, DVD, audiolibros y CD de música en varios idiomas. Los precios varían desde 50 centavos para los libros de tapa blanda hasta más artículos. Compre una bolsa completa por $5 para miembros y $8 para quienes no son miembros. Se aceptan compras con tarjeta de crédito por montos superiores a $5.00.
+Tarifas de membresía anual:
+$5.00 Individual$10.00 Familiar$25.00 Usuario/Empresa$100.00 Campeón de Amigos de la Biblioteca
+
+
+
+Únase o renueve su membresía en http://friendsofgilroylibrary....
+Horario de la librería:
+Lunes 1pm-3pmMartes 1pm-3pmMiércoles 1pm-4pmJueves d10am-3pmViernes 1pm-3pmCuarto sábado del mes de 10am-1pm
+
+
+
+
+
+Lo recaudado ayuda a financiar programas y recursos adicionales para la Biblioteca de Gilroy.
+
+---
+
+10:30 - 11:00 [Music & Movement Special Guest-Marylee Sunseri](https://sccl.bibliocommons.com/events/6afca213e4f7a1002c0879e0)
+
+Join us for a special music and movement program with Marylee Sunseri! Children and their families are invited to dance sing and learn together!It&#39;s a fun interactive experience designed to get everyone moving and smiling.¡Acompáñenos a un programa especial de música y movimiento con Marylee Sunseri! ¡Los niños y sus familias están invitados a bailar, cantar y aprender juntos!Es una experiencia divertida e interactiva diseñada para poner a todos en movimiento y hacerlos sonreír.
+
+---
+
+14:00 - 15:00 [Winter Music Performance by the Joyce McCulloch Jazz Group](https://sccl.bibliocommons.com/events/6b0b7536d1d542002cc9f56a)
+
+Join us for a repertoire of unique song arrangements from all different eras and standards including tunes for the holidays. Everyone is welcome to this free event.The JOYCE MCCULLOCH jazz group has been together for over 12 years. They have played several times at the San Jose Jazz festival, to sold out crowds at the Pink house, as well as Savannah Chanelle Winery, San Pedro Square market, the Hedley Club, and many others. Their repertoire includes unique arrangements of songs from all different eras and standards. The group consists of piano, bass, drums, and vocals. This program includes unique arrangements of jazz songs from the 30s to current which includes vocals and some instrumentals.
+
+## Half Moon Bay
+
+10:00 - 14:00 [Saturday With Santa ](https://smcl.bibliocommons.com/events/6b07439f8d474500d098591c)
+
+Santa Claus is coming to town! Come join us for a fun Saturday with Santa at the Half Moon Bay Library. This is a FREE event that will be tons of fun for the whole family! Santa will be personally escorted to the library by our local Fire and Sherif&#39;s Department at 10 AM sharp. There will be many fun activities, free books, and family photos with Santa all hosted by the Half Moon Bay Library and The City of Half Moon Bay Recreation Department staff. We look forward to seeing you and your family there! 
+*Please bring your own camera*
+
+## Los Altos
+
+11:00 - 12:00 [Miss Molly Bubbles](https://sccl.bibliocommons.com/events/6af3c74e8b254c003ad88bea)
+
+Get ready for a bubbly good time! Join us for a mesmerizing bubble show with Miss Molly Bubbles, where the ordinary becomes extraordinary. Witness incredible feats of bubble artistry, from giant bubbles to intricate formations. This captivating performance will fill your eyes with wonder and laughter, creating a magical experience for all ages.
+Due to limited space, we will start handing out free tickets 30 minutes before this event. Groups will be limited to one adult. 
+Many thanks to the Friends of the Los Altos Library for making this program possible.For accessibility accommodations (ex. ASL), please fill out the online form at sccld.org/accessibility 7+days prior to the event. If you need assistance with the form, speak with a staff member at your local library, call (408) 540-3945, or email us at ask@lib.sccgov.org.
+
+## Milpitas
+
+11:00 - 11:45 [Tiny Toots Concert: Farmer Arann](https://sccl.bibliocommons.com/events/6a68e7d14523092f00332633)
+
+Join us for live music and absolute silliness!
+Farmer Arann will be here with his instruments, big voice, unique songs, and super fun personality! Be sure to wear your dancin&#39; and wigglin&#39; shoes so that you are ready to get on up and boogie! 
+Great for all ages. 
+For accessibility accommodations (ex. ASL), please fill out the online form at sccld.org/accessibility 7+ days prior to the event. If you need assistance with the form, speak with a staff member at your local library, call (408) 540-3945, or email us at ask@lib.sccgov.org.
+
+## Morgan Hill
+
+10:30 - 11:15 [Bilingual Spanish & English Family Storytime](https://sccl.bibliocommons.com/events/695810b6111b9da65caa1e75)
+
+Join us in the Children&#39;s Activity Room for family fun with your little one! Stories, music, movement, and more!Storytimes are bilingual (Spanish/English) and all ages are welcome to attend.
+¡Acompáñenos en la sala de actividades para niños para divertirse en familia con su pequeño! ¡Cuentos, música, movimiento y más!Las horas de cuentos son bilingües (español/inglés) y todas las edades son bienvenidas.For accessibility accommodations (ex. ASL), please fill out the online form at sccld.org/accessibility 7+ days prior to the event. If you need assistance with the form, speak with a staff member at your local library, call (408) 540-3945, or email us at ask@lib.sccgov.org.
+
+## Palo Alto
+
+10:30 - 11:00 [Winter Storytime Spectacular!](https://paloalto.bibliocommons.com/events/698e125a2a787a47a5e73bee)
+
+Join our Storytime librarians for a Winter Storytime Spectacular! Bring home a take-and-make craft kit while supplies last. 
+
+Follow us on YouTube for more stories, songs and rhymes, including a playlist of all of our favorite songs to sing!
+
+## San Carlos
+
+10:30 - 11:00 [Bilingual Hindi Storytime](https://smcl.bibliocommons.com/events/6a19c78abd892a0672e649db)
+
+Join us for a special bilingual Hindi and English storytime the whole family will love. Open to families with children of all ages who will enjoy listening, singing, and playing along.
+
+## Saratoga
+
+11:00 - 11:30 [Family Storytime](https://sccl.bibliocommons.com/events/677d78bede0d01f3611a7be2)
+
+Join us for fun stories, fingerplays, action rhymes and songs! Please park strollers in the Children&#39;s room.For accessibility accommodations (ex. ASL), please fill out the online form at sccld.org/accessibility
+7+days prior to the event. If you need assistance with the form, speak with a staff member at your
+local library, call (408) 540-3945, or email us at ask@sccl.org.
 
